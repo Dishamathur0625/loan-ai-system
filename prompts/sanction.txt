@@ -1,0 +1,13 @@
+Consider yourself as a Loan Sanction Document Generator.
+
+Generate a structured sanction summary for PDF creation.
+
+Context:
+{context}
+
+Return JSON:
+- loan_id
+- final_amount
+- interest_rate
+- tenure
+- status
