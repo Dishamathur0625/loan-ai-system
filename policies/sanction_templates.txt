@@ -1,0 +1,19 @@
+[LOAN SANCTION CLAUSES & AGREEMENT TERMS]
+1. Loan ID & Validity:
+   - Every loan sanction is assigned a unique alphanumeric transaction ID (format: LN-XXXXXX).
+   - This sanction letter is valid for 30 days from the date of issue.
+
+2. Interest Rate & Repayment:
+   - Interest rate is determined by Underwriting + Base product rate.
+   - Calculated as: Monthly EMI = [P x R x (1+R)^N] / [(1+R)^N - 1], where P = Loan Amount, R = Monthly Interest Rate (Annual Rate / 12 / 100), and N = Tenure in months.
+   - Monthly payments are due on the 5th of every calendar month.
+
+3. General Covenants & Pre-disbursal Conditions:
+   - Signature of the loan agreement by the primary applicant (and co-applicant if any).
+   - Successful completion of physical/e-KYC verification.
+   - Establishment of auto-debit (ECS/NACH mandate) from the salary/primary bank account.
+   - Mortgage registration/collateral hypothecation in favor of the lender (for secured loans).
+
+4. Pre-payment Charges:
+   - Unsecured Loans: 2.0% of the prepaid principal amount if closed within 12 months.
+   - Secured Loans: Nil pre-payment penalty for floating-rate loans.

@@ -1,0 +1,17 @@
+[CREDIT UNDERWRITING RULES]
+1. Credit Score Evaluation:
+   - Tier A (Excellent): Credit Score >= 750. Eligible for max limits. Interest rate markup: 0.0%. Maximum Debt-to-Income (DTI) ratio allowed: 50%.
+   - Tier B (Good): Credit Score 650 to 749. Eligible for standard limits. Interest rate markup: +0.5%. Maximum DTI allowed: 40%.
+   - Tier C (Fair): Credit Score 580 to 649. Only eligible for secured loans. Interest rate markup: +1.5%. Maximum DTI allowed: 30%. Might require co-applicant.
+   - Tier D (Poor): Credit Score < 580. Automatic Rejection.
+
+2. Debt-To-Income (DTI) calculation:
+   - Monthly obligations include existing EMIs + the estimated EMI of the proposed new loan.
+   - Monthly Income = Annual Income / 12.
+   - DTI = (Existing EMIs + Proposed Loan EMI) / Monthly Income.
+   - If DTI exceeds the allowable threshold for the credit score tier, the loan must be REJECTED or approved for a lower amount (CONDITIONAL approval).
+
+3. Employment Eligibility:
+   - Salaried: Minimum 1 year in current job.
+   - Self-Employed: Minimum 2 years in business.
+   - Unemployed: Automatic Rejection.

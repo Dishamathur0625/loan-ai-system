@@ -1,0 +1,34 @@
+[LOAN PRODUCTS CATALOG]
+1. Home Loan (Secured)
+   - Interest Rate: 8.5% p.a.
+   - Max Tenure: 360 months (30 years)
+   - Min Tenure: 120 months (10 years)
+   - Maximum Limit: $1,000,000 (or equivalent)
+   - Collateral Required: Property Mortgage
+
+2. Auto Loan (Secured)
+   - Interest Rate: 9.5% p.a.
+   - Max Tenure: 84 months (7 years)
+   - Min Tenure: 36 months (3 years)
+   - Maximum Limit: $100,000
+   - Collateral Required: Vehicle Hypothecation
+
+3. Personal Loan (Unsecured)
+   - Interest Rate: 12.0% p.a.
+   - Max Tenure: 60 months (5 years)
+   - Min Tenure: 12 months (1 year)
+   - Maximum Limit: $50,000
+   - Collateral Required: None
+
+4. Education Loan (Secured/Unsecured)
+   - Interest Rate: 10.0% p.a.
+   - Max Tenure: 180 months (15 years)
+   - Min Tenure: 60 months (5 years)
+   - Maximum Limit: $150,000
+   - Collateral Required: Parent/Guardian as Co-applicant; Property mortgage if loan exceeds $50,000
+
+[SALES GUIDELINES & LIMITS]
+- Recommended amount must never exceed the customer's requested amount.
+- Recommend the best matching product based on context.
+- Estimated EMI should not exceed 40% of the customer's gross monthly income (Income / 12).
+- If credit score is > 750, they qualify for premium pricing (0.5% discount on base interest rate for Home and Auto loans).

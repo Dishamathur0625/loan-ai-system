@@ -8,7 +8,7 @@ class BaseRAGAgent:
         self.llm = GeminiLLM()
         self.retriever = RAGRetriever(rag_namespace)
 
-        with open(prompt_template_path) as f:
+        with open(prompt_template_path, encoding="utf-8") as f:
             self.prompt_template = f.read()
 
     def build_prompt(self, context, query):

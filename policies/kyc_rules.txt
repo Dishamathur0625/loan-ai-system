@@ -1,0 +1,20 @@
+[KYC COMPLIANCE CHECKLIST]
+1. Identity Verification (Primary)
+   - Mandatory Documents: Passport, Aadhaar Card, PAN Card, or Driver's License.
+   - Requirement: Name, Date of Birth, and Photo must match the details in the loan application.
+
+2. Employment & Income Proof
+   - Salaried Employees: Pay Slips for the last 3 months, Form 16 (tax certificate), and a Bank Statement showing salary credits for 6 months.
+   - Self-Employed/Business Owners: Income Tax Returns (ITR) for the last 2 years, Business Registration Certificate, and a Bank Statement for 12 months.
+
+3. Address Verification
+   - Accepted Documents: Utility Bills (Electricity, Gas, Water) not older than 3 months, Rental Agreement, or Aadhaar.
+
+[RISK CATEGORIZATION & COMPLIANCE]
+- High-Risk Profiles:
+  - If employment is "Unemployed" or "Student" (without a co-applicant), classify as high risk.
+  - If the credit score is below 550, flag for potential risk.
+- Verification Output:
+  - If primary identity document is uploaded and matches, set KYC status to "verified".
+  - If any document is missing or mismatched, set KYC status to "failed" and list required documents.
+  - For salaried employees, pay slips are mandatory. For business/self-employed, ITR filings are mandatory.
